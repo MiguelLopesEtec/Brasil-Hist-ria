@@ -10,7 +10,7 @@
     font-family: 'Crimson Text';
     place-self: center;
     font-size: 40px;
-    margin-top: 16px;
+    margin-top: 14px;
 }
 
 .RegTitle {
@@ -325,4 +325,5 @@
     margin: auto;
     height: 200px;
     border-radius: 5px;
+
 }
